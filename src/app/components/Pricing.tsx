@@ -60,7 +60,7 @@ export default function Pricing() {
   return (
     <section id="pricing" className="py-24 relative">
       {/* Background glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-indigo-600/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-cyan-600/5 rounded-full blur-3xl pointer-events-none" />
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -102,13 +102,13 @@ export default function Pricing() {
               key={index}
               className={`relative rounded-2xl p-8 ${
                 plan.popular
-                  ? 'bg-gradient-to-b from-indigo-600/20 to-purple-600/10 border-2 border-indigo-500/50'
+                  ? 'bg-gradient-to-b from-cyan-600/20 to-blue-600/10 border-2 border-cyan-500/50'
                   : 'bg-white/[0.02] border border-white/5'
               }`}
             >
               {/* Popular badge */}
               {plan.popular && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 text-sm font-medium text-white">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-cyan-500 to-blue-500 text-sm font-medium text-white">
                   Most Popular
                 </div>
               )}
@@ -141,7 +141,7 @@ export default function Pricing() {
                 {plan.features.map((feature, i) => (
                   <li key={i} className="flex items-start gap-3">
                     <svg
-                      className="w-5 h-5 text-indigo-400 flex-shrink-0 mt-0.5"
+                      className="w-5 h-5 text-cyan-400 flex-shrink-0 mt-0.5"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"

@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-20 pb-16 overflow-hidden">
       {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-indigo-900/20 via-[#0a0a0a] to-[#0a0a0a] pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-b from-cyan-900/20 via-[#0a0a0a] to-[#0a0a0a] pointer-events-none" />
       
       {/* Grid pattern */}
       <div 

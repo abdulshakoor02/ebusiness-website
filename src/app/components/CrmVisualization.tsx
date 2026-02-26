@@ -6,7 +6,7 @@ export default function CrmVisualization() {
       {/* Main 3D Container */}
       <div className="relative animate-float">
         {/* Glow effect behind */}
-        <div className="absolute -inset-10 bg-gradient-to-r from-indigo-500/20 via-purple-500/20 to-pink-500/20 rounded-full blur-3xl animate-pulse-glow" />
+        <div className="absolute -inset-10 bg-gradient-to-r from-cyan-500/20 via-blue-500/20 to-sky-500/20 rounded-full blur-3xl animate-pulse-glow" />
         
         {/* Main Dashboard Card */}
         <div 
@@ -32,7 +32,7 @@ export default function CrmVisualization() {
             <div className="grid grid-cols-3 gap-3">
               {[1, 2, 3].map((i) => (
                 <div key={i} className="bg-white/5 rounded-lg p-3">
-                  <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500/30 to-purple-500/30 mb-2" />
+                  <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-500/30 to-blue-500/30 mb-2" />
                   <div className="w-12 h-2 bg-white/20 rounded" />
                   <div className="w-16 h-2 bg-white/10 rounded mt-1" />
                 </div>
@@ -45,7 +45,7 @@ export default function CrmVisualization() {
                 {[40, 65, 45, 80, 55, 90, 70].map((height, i) => (
                   <div
                     key={i}
-                    className="flex-1 bg-gradient-to-t from-indigo-500/50 to-purple-500/50 rounded-t"
+                    className="flex-1 bg-gradient-to-t from-cyan-500/50 to-blue-500/50 rounded-t"
                     style={{ height: `${height}%` }}
                   />
                 ))}
@@ -69,7 +69,7 @@ export default function CrmVisualization() {
 
           {/* 3D Floating Elements */}
           <div
-            className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-xl p-3 shadow-xl"
+            className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl p-3 shadow-xl"
             style={{
               transform: 'translateZ(40px)',
             }}
@@ -100,8 +100,8 @@ export default function CrmVisualization() {
           >
             <defs>
               <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#6366f1" stopOpacity="0.5" />
-                <stop offset="100%" stopColor="#a855f7" stopOpacity="0.2" />
+                <stop offset="0%" stopColor="#00A0FF" stopOpacity="0.5" />
+                <stop offset="100%" stopColor="#0088DD" stopOpacity="0.2" />
               </linearGradient>
             </defs>
             <circle cx="50%" cy="50%" r="180" fill="none" stroke="url(#lineGrad)" strokeWidth="1" className="animate-rotate-slow" strokeDasharray="10 5" />
@@ -110,9 +110,9 @@ export default function CrmVisualization() {
         </div>
 
         {/* Floating particles */}
-        <div className="absolute top-10 -left-10 w-4 h-4 bg-indigo-500/50 rounded-full blur-sm animate-float" style={{ animationDelay: '1s' }} />
-        <div className="absolute top-1/2 -right-12 w-3 h-3 bg-purple-500/50 rounded-full blur-sm animate-float" style={{ animationDelay: '2s' }} />
-        <div className="absolute bottom-20 -left-8 w-2 h-2 bg-pink-500/50 rounded-full blur-sm animate-float" style={{ animationDelay: '3s' }} />
+        <div className="absolute top-10 -left-10 w-4 h-4 bg-cyan-500/50 rounded-full blur-sm animate-float" style={{ animationDelay: '1s' }} />
+        <div className="absolute top-1/2 -right-12 w-3 h-3 bg-blue-500/50 rounded-full blur-sm animate-float" style={{ animationDelay: '2s' }} />
+        <div className="absolute bottom-20 -left-8 w-2 h-2 bg-sky-500/50 rounded-full blur-sm animate-float" style={{ animationDelay: '3s' }} />
       </div>
     </div>
   );
